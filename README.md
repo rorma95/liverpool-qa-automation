@@ -4,7 +4,7 @@ Prueba técnica de QA Automation. Automatiza con **Selenium + Java + Cucumber** 
 
 > **Alcance de seguridad:** las pruebas se detienen al llegar al checkout. Nunca se paga, no se capturan datos de pago y no se genera ningún pedido.
 
-**Video con la explicación de la solución:** (pegar aquí el enlace al video)
+**Video con la explicación de la solución:** Se encuentran tres videos en la siguiente carpeta de Google Drive: https://drive.google.com/drive/folders/1j2sBcCPbf4u1fV8WVAvmfgiNBq5ca1WT
 
 ## Contenido
 
